@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ejemplo-servicio
+  description: Servicio de ejemplo
+spec:
+  type: service
+  lifecycle: production
+  owner: team-plataforma
